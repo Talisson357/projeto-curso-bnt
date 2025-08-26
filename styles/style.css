@@ -8,7 +8,7 @@
 /* Fundo com gradiente */
 body {
   font-family: 'Segoe UI', Tahoma, sans-serif;
-  background: linear-gradient(135deg, #ff512f, #dd2476);
+  background: url("1374522.png");
   display: flex;
   justify-content: center;
   align-items: center;
